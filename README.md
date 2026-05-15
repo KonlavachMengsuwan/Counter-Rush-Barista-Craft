@@ -1,6 +1,7 @@
 # Counter Rush: Barista Craft
-
 A cute 2D barista clicking game where you craft drinks behind the cafe counter, serve guests fast, and chase tips during the rush.
+<img width="1411" height="992" alt="image" src="https://github.com/user-attachments/assets/875c2d0e-7c40-4338-a15a-3a6fec60a282" />
+<img width="1234" height="770" alt="image" src="https://github.com/user-attachments/assets/a1cea2c5-781e-4275-a461-192c6003da99" />
 
 ## Download
 
@@ -32,6 +33,7 @@ npm run dist:mac
 The `.dmg` and `.zip` files will appear in `release/`.
 
 ## About The Game
+<img width="1077" height="607" alt="image" src="https://github.com/user-attachments/assets/5cbe324d-d255-4d71-ad79-bd6234cd4cc4" />
 
 You play from the barista's point of view. Customers arrive with drink orders, colleagues handle the money, and you focus on making drinks correctly.
 
@@ -44,6 +46,7 @@ The main loop is simple:
 5. If you make a mistake, throw the drink away and remake it.
 
 ## Features
+<img width="2552" height="1353" alt="image" src="https://github.com/user-attachments/assets/4472a2f9-5fcf-44fb-9165-5c15feaf8e40" />
 
 - Cute cartoon cafe counter UI
 - Strict recipe mode with wrong-step ruined drinks
